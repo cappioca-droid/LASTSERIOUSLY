@@ -1,0 +1,16 @@
+name: NullPortals
+version: 1.1.0
+main: dev.nullportals.NullPortals
+api-version: "26.3"
+description: Nether portals that link to a player or to coordinates in any dimension.
+commands:
+  portal:
+    description: Open or remove linked portals.
+    usage: /portal <open|unlink>
+permissions:
+  nullportals.open:
+    description: Use /portal open
+    default: op
+  nullportals.unlink:
+    description: Use /portal unlink
+    default: op
